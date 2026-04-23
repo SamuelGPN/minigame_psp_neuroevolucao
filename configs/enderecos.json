@@ -1,0 +1,26 @@
+{
+  "enderecos": {
+    "endereco_base_ppsspp": "0x1b0acac0000",
+    "vida": "0x1B0B54b360C",
+    "combustivel": "0x1B0B5536C74",
+    "pontuacao": "0x1B0B5536C60",
+    "recorde": "0x1B0B54B3608",
+    "con_band_apos_hip": "0x1B0B5536C70",
+    "contador_bandeiras": "0x1B0B5536C64",
+    "round": "1B0B5576FD4",
+    "direcao_car": "0x1B0B5536E28",
+    "teste": "0x1B0B5ED5F78",
+    "x": "0x1B0B5536E10",
+    "y": "0x1B0B5536E12",
+    "x_ini": "0x1B0B5536C88",
+    "y_ini": "0x1B0B5536C8A",
+    "aplicar_direcao_car": "0x1B0B5536E2A",
+    "fumaca_valor_ente_1e3": "0x1B0B5536E30",
+    "pausar": "0x1B0B5536C59",
+    "contador_band_partida": "0x1B0B5536C70",
+    "contador_band_geral": "0x1B0B5536C64",
+    "bloco_base_mapa_1": "0x1B0B5ED5887",
+    "bloco_base_mapa_2": "0x1B0B5ED5FE7",
+    "bloco_base_mapa_4": "0x1B0B5ED6747"
+  }
+}
